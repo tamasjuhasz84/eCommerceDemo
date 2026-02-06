@@ -1,0 +1,75 @@
+export const products = [
+  {
+    id: "p-1001",
+    name: "Basic Hoodie",
+    category: "hoodies",
+    price: 18990,
+    originalPrice: 22990,
+    inStock: true,
+    popularity: 87,
+    images: [
+      "https://picsum.photos/seed/hoodie1/900/900",
+      "https://picsum.photos/seed/hoodie2/900/900",
+      "https://picsum.photos/seed/hoodie3/900/900",
+    ],
+    variants: {
+      color: ["black", "grey", "navy"],
+      size: ["S", "M", "L", "XL"],
+    },
+    description: "Warm everyday hoodie with a clean fit.",
+  },
+  {
+    id: "p-1002",
+    name: "Minimal Sneakers",
+    category: "shoes",
+    price: 34990,
+    originalPrice: null,
+    inStock: true,
+    popularity: 93,
+    images: [
+      "https://picsum.photos/seed/sneaker1/900/900",
+      "https://picsum.photos/seed/sneaker2/900/900",
+    ],
+    variants: {
+      color: ["white", "black"],
+      size: ["40", "41", "42", "43", "44", "45"],
+    },
+    description: "Lightweight sneakers for daily wear.",
+  },
+  {
+    id: "p-1003",
+    name: "Everyday Backpack",
+    category: "bags",
+    price: 24990,
+    originalPrice: 27990,
+    inStock: false,
+    popularity: 74,
+    images: [
+      "https://picsum.photos/seed/bag1/900/900",
+      "https://picsum.photos/seed/bag2/900/900",
+    ],
+    variants: {
+      color: ["black", "olive"],
+      size: ["One size"],
+    },
+    description: "Compact backpack with laptop sleeve.",
+  },
+  {
+    id: "p-1004",
+    name: "Classic T-Shirt",
+    category: "tshirts",
+    price: 8990,
+    originalPrice: null,
+    inStock: true,
+    popularity: 66,
+    images: [
+      "https://picsum.photos/seed/tee1/900/900",
+      "https://picsum.photos/seed/tee2/900/900",
+    ],
+    variants: {
+      color: ["white", "black", "sand"],
+      size: ["S", "M", "L", "XL"],
+    },
+    description: "Soft cotton tee, regular fit.",
+  },
+];
